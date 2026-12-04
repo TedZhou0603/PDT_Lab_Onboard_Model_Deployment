@@ -1,0 +1,4 @@
+long: 71inch 70.5 to 71.5
+Lat = 7inch
+40.5 from camera to ground 
+26 from camera to console 
