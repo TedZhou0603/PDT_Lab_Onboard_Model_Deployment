@@ -2,9 +2,9 @@ import numpy as np
 from scipy.spatial.transform import Rotation
 
 R_C_T = np.array([
-    [0.985,  0.110,  0.129],
-    [0.100, -0.991,  0.085],
-    [0.138, -0.071, -0.988]
+    [0.9869, -0.1121,  0.1478],
+    [0.1071,  0.9931,  0.0479],
+    [-0.1478, -0.0314, 0.9885]
 ])
 
 R_B_T = np.array([
