@@ -2,8 +2,8 @@ incase you forget list:
 
 # Turn on camera with current camera intrinisc properties
 ros2 run vimbax_camera vimbax_camera_node \
-  --ros-args \
-  -p camera_info_url:=file:///home/dev/Desktop/ros2_bridge/PDT_Lab_Onboard_Model_Deployment/calibration-tools/mako_calibration.yaml
+--ros-args \
+-p camera_info_url:=file:///home/dev/Desktop/ros2_bridge/PDT_Lab_Onboard_Model_Deployment/calibration-tools/mako_calibration.yaml
 
 # Start Image Rectification 
 ros2 run image_proc rectify_node --ros-args \
